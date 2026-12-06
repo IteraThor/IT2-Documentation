@@ -34,6 +34,7 @@
 - **Du hast die Wahl** - robuste **Heat-Insert**-Version oder schnelle **selbstschneidende** Version
 - **Verdeckte Kabel** - in den Armen geführt, passt ohne Umbau zu Standard-Hohlsteckern
 - **Ohne Supports** - alle Teile drucken ohne Stützstrukturen
+- **Baseplate mit Schalldämmung** - optionale [Baseplate](BASEPLATE.de.md) mit TPU-Dämpfern, die Vibrationen von der Wand fernhalten
 
 <details>
 <summary><b>Abmessungen</b> (zum Aufklappen klicken)</summary>

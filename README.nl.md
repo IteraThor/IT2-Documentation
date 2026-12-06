@@ -34,6 +34,7 @@
 - **Jij kiest** - stevige **heat insert**-versie of snelle **self-tapping**-versie
 - **Verborgen kabels** - door de armen geleid, past zonder aanpassing op standaard voedingspluggen
 - **Zonder supports** - alle onderdelen printen zonder supports
+- **Baseplate met geluidsdemping** - optionele [baseplate](BASEPLATE.nl.md) met TPU-dempers die trillingen uit de muur houden
 
 <details>
 <summary><b>Afmetingen</b> (klik om uit te klappen)</summary>

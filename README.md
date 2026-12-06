@@ -34,6 +34,7 @@
 - **Your choice** - robust **heat insert** version or quick **self-tapping** version
 - **Hidden cables** - routed inside the arms, fits standard power barrels as-is
 - **Support-free** - every part prints without supports
+- **Baseplate with noise dampening** - optional [baseplate](BASEPLATE.md) with TPU dampeners that keep vibrations out of the wall
 
 <details>
 <summary><b>Dimensions</b> (click to expand)</summary>
