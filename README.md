@@ -1,16 +1,47 @@
-![IT2 - Modular Autodarts Scoring System](images/banner.png)
+<p align="center">
+  <img src="images/banner.png" alt="IT2 - Modular Autodarts Scoring System" width="800">
+</p>
 
-# IT2 - Autodarts Scoring System Manual
+<p align="center">
+  <b>English</b> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.nl.md">Nederlands</a>
+</p>
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20My%20Server-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/invite/pZAjmwV5kE)
+<h3 align="center">Welcome to IT2</h3>
 
-> 📥 **[Download on Makerworld](https://makerworld.com/en/models/1334165)** · 🛠️ Optional: **[Baseplate Manual](BASEPLATE.md)** · 🌍 [Deutsch](README.de.md) | [Nederlands](README.nl.md)
->
-> *Solo project - the docs are partly AI-assisted and still being polished. Something unclear? Let me know on Discord.*
+<p align="center">
+  A slim, support-free 3D-printed camera ring for <b>Autodarts</b>, with hidden cable routing.<br>
+  Fits the <b>Winmau Plasma</b>, the <b>Target Corona</b> or the <b>IT2 DIY ring</b>.
+</p>
 
-A slim, support-free 3D-printed light ring with hidden cable routing. Works with the **Winmau Plasma**, **Target Corona** or the **IT2 DIY ring**, in a **heat insert** or **self-tapping** version.
+<p align="center">
+  <a href="https://makerworld.com/en/models/1334165"><img src="https://img.shields.io/badge/Download-Makerworld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Download on Makerworld"></a>
+  <a href="https://discord.com/invite/pZAjmwV5kE"><img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <a href="BASEPLATE.md"><img src="https://img.shields.io/badge/Optional-Baseplate%20Manual-555555?style=for-the-badge" alt="Baseplate Manual"></a>
+</p>
 
+<table align="center">
+  <tr>
+    <td><img src="images/00_thumbnails/plasma.jpg" width="260" alt="IT2 on a Winmau Plasma"></td>
+    <td><img src="images/00_thumbnails/diy.jpg" width="260" alt="IT2 with the DIY light ring"></td>
+    <td><img src="images/00_thumbnails/corona.jpg" width="260" alt="IT2 on a Target Corona"></td>
+  </tr>
+</table>
+
+### Why IT2?
+
+- **Ultra-slim** - the DIY ring is about 30% slimmer than other designs, with no light leaks
+- **One screw type** - just 12× M4 screws for the whole main system
+- **Your choice** - robust **heat insert** version or quick **self-tapping** version
+- **Hidden cables** - routed inside the arms, fits standard power barrels as-is
+- **Support-free** - every part prints without supports
+
+<details>
+<summary><b>Dimensions</b> (click to expand)</summary>
+<br>
 <a href="images/01_overview/dimensions.png"><img src="images/01_overview/dimensions.png" width="600" alt="dimensions"></a>
+</details>
+
+> 💬 *This is a solo project - the docs are partly AI-assisted and still being polished. Something unclear? Let me know on [Discord](https://discord.com/invite/pZAjmwV5kE).*
 
 ## Contents
 1. [What You'll Need](#1-what-youll-need)

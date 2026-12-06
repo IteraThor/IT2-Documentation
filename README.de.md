@@ -1,16 +1,47 @@
-![IT2 - Modular Autodarts Scoring System](images/banner.png)
+<p align="center">
+  <img src="images/banner.png" alt="IT2 - Modular Autodarts Scoring System" width="800">
+</p>
 
-# IT2 - Autodarts Scoring System Handbuch
+<p align="center">
+  <a href="README.md">English</a> &nbsp;·&nbsp; <b>Deutsch</b> &nbsp;·&nbsp; <a href="README.nl.md">Nederlands</a>
+</p>
 
-[![Discord](https://img.shields.io/badge/Discord-Server%20beitreten-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/invite/pZAjmwV5kE)
+<h3 align="center">Willkommen bei IT2</h3>
 
-> 📥 **[Download auf Makerworld](https://makerworld.com/en/models/1334165)** · 🛠️ Optional: **[Baseplate Handbuch](BASEPLATE.de.md)** · 🌍 [English](README.md) | [Nederlands](README.nl.md)
->
-> *Ein-Mann-Projekt - die Doku ist teilweise KI-unterstützt und wird noch verfeinert. Etwas unklar? Sag mir auf Discord Bescheid.*
+<p align="center">
+  Ein schlanker, ohne Supports druckbarer Kamera-Ring für <b>Autodarts</b>, mit verdeckter Kabelführung.<br>
+  Passt zum <b>Winmau Plasma</b>, zum <b>Target Corona</b> oder zum <b>IT2 DIY-Ring</b>.
+</p>
 
-Ein schlanker, ohne Supports druckbarer Lichtring mit verdeckter Kabelführung. Passt zum **Winmau Plasma**, **Target Corona** oder dem **IT2 DIY-Ring**, als **Heat-Insert-** oder **selbstschneidende** Version.
+<p align="center">
+  <a href="https://makerworld.com/en/models/1334165"><img src="https://img.shields.io/badge/Download-Makerworld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Download auf Makerworld"></a>
+  <a href="https://discord.com/invite/pZAjmwV5kE"><img src="https://img.shields.io/badge/Discord-Community%20beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord beitreten"></a>
+  <a href="BASEPLATE.de.md"><img src="https://img.shields.io/badge/Optional-Baseplate%20Handbuch-555555?style=for-the-badge" alt="Baseplate Handbuch"></a>
+</p>
 
+<table align="center">
+  <tr>
+    <td><img src="images/00_thumbnails/plasma.jpg" width="260" alt="IT2 am Winmau Plasma"></td>
+    <td><img src="images/00_thumbnails/diy.jpg" width="260" alt="IT2 mit DIY-Lichtring"></td>
+    <td><img src="images/00_thumbnails/corona.jpg" width="260" alt="IT2 am Target Corona"></td>
+  </tr>
+</table>
+
+### Warum IT2?
+
+- **Ultraschlank** - der DIY-Ring ist ca. 30% schlanker als andere Designs, ohne Lichtlecks
+- **Eine Schraubensorte** - nur 12× M4-Schrauben für das ganze Hauptsystem
+- **Du hast die Wahl** - robuste **Heat-Insert**-Version oder schnelle **selbstschneidende** Version
+- **Verdeckte Kabel** - in den Armen geführt, passt ohne Umbau zu Standard-Hohlsteckern
+- **Ohne Supports** - alle Teile drucken ohne Stützstrukturen
+
+<details>
+<summary><b>Abmessungen</b> (zum Aufklappen klicken)</summary>
+<br>
 <a href="images/01_overview/dimensions.png"><img src="images/01_overview/dimensions.png" width="600" alt="Abmessungen"></a>
+</details>
+
+> 💬 *Ein-Mann-Projekt - die Doku ist teilweise KI-unterstützt und wird noch verfeinert. Etwas unklar? Sag mir auf [Discord](https://discord.com/invite/pZAjmwV5kE) Bescheid.*
 
 ## Inhalt
 1. [Was du brauchst](#1-was-du-brauchst)
