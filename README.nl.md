@@ -69,7 +69,7 @@
 | ----------- | -------- | ---- |
 | Inbussleutelset | M4- en M2-schroeven | [Aliexpress](https://s.click.aliexpress.com/e/_c3OuwTrf) · [Amazon.de](https://amzn.to/4nWmdhU) |
 | Tang / Zijkniptang | Cameraframes verkleinen | [Aliexpress](https://s.click.aliexpress.com/e/_c4NYxuoH) · [Amazon.de](https://amzn.to/3PBMeql) |
-| Soldeerbout | Heat inserts (alleen heat insert-versie) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://amzn.to/3PBMeql) |
+| Soldeerbout | Heat inserts (alleen heat insert-versie) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://link.amazon/B0cF42QVw) |
 
 > - 🖨️ Gebruik je de Makerworld .3mf-profielen niet? Zie de **[Printgids](PRINTING.md)**.
 > - 🧩 Extra onderdelen (bijv. een gesloten schroefdeksel voor arm-uiteinden zonder kabel): **[Alternative Files](Alternative%20Files/README.md)**.
@@ -116,11 +116,9 @@ Bouw **3 armen**. Dit is voor elke ringoptie hetzelfde.
 
 ### Winmau Plasma
 
-**①** Schroef de 3 armen met **M4**-schroeven op de Plasma-ring.
+**①** Schroef de 3 armen met elk **2× M4**-schroeven op de Plasma-ring.
 
 <a href="images/04_options/01_plasma_mounting.png"><img src="images/04_options/01_plasma_mounting.png" width="600" alt="Plasma montage"></a>
-
-> 💡 De Plasma-stroomkabel kan in de IT2-armen worden weggewerkt - handleiding volgt.
 
 ### IT2 DIY-ring
 
@@ -132,13 +130,15 @@ Bouw **3 armen**. Dit is voor elke ringoptie hetzelfde.
 
 <a href="images/04_options/03_diy_led_install.png"><img src="images/04_options/03_diy_led_install.png" width="600" alt="LED-strip plaatsen"></a>
 
-**③** Schroef de 3 armen met **M4**-schroeven op de ring.
+**③** Schroef de 3 armen met elk **2× M4**-schroeven op de ring.
 
 <a href="images/04_options/04_diy_arm_mounting.png"><img src="images/04_options/04_diy_arm_mounting.png" width="600" alt="armen monteren"></a>
 
+**④** Steek de draadeinden van de LED-strip in de **DC-aansluiting**: rood in **+**, zwart in **−**. Sluit daarna de **12V-voeding** aan (zie [Elektronica](#7-elektronica--faq)).
+
 ### Target Corona
 
-**①** Schroef de **onderste adapterdelen** met **M4**-schroeven op de 3 armen.
+**①** Schroef de **onderste adapterdelen** met **2× M4**-schroeven per arm op de 3 armen.
 
 <a href="images/04_options/05_corona_adapter_prep.png"><img src="images/04_options/05_corona_adapter_prep.png" width="600" alt="Corona adapter voorbereiden"></a>
 
@@ -153,8 +153,6 @@ Bouw **3 armen**. Dit is voor elke ringoptie hetzelfde.
 **④** Verdeel de armen op ongeveer **120°** van elkaar - dat scheelt later fijnafstelling.
 
 <a href="images/04_options/08_corona_alignment.png"><img src="images/04_options/08_corona_alignment.png" width="600" alt="Corona uitlijning"></a>
-
-> 💡 De Corona-stroomkabel kan in de IT2-armen worden weggewerkt - handleiding volgt.
 
 ### Low Ceiling DIY-ring
 
@@ -218,7 +216,7 @@ Met Baseplate? → **[Baseplate Handleiding](BASEPLATE.nl.md)**. Direct monteren
 | LED-strip | Auxmer 5000K 12V 9.6W | [Aliexpress](https://s.click.aliexpress.com/e/_c3z7FC4l) | Beste kleurweergave |
 | Voeding | 12V 3A | [Aliexpress](https://s.click.aliexpress.com/e/_c2IYxq1R) | Voor de DIY LED-strip |
 | DC-connector | 2,1mm DC-bus | [Aliexpress](https://s.click.aliexpress.com/e/_c3L2uy4H) | Voeding → LED's |
-| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB opslag) | | Goede prijs-kwaliteitverhouding |
+| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB opslag) | [eBay](https://www.ebay.de/sch/i.html?_nkw=dell+wyse+5070) | Goede prijs-kwaliteitverhouding |
 | Touchscreen | Anmite 16" | [Aliexpress](https://s.click.aliexpress.com/e/_c34qKHYZ) | Goede prijs-kwaliteitverhouding |
 
 </details>

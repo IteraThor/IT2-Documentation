@@ -15,18 +15,18 @@ Die **IT2 Baseplate** ist eine Montagelösung für das IT2 Autodarts-System. Sie
 
 ---
 ## Inhaltsverzeichnis
-1. [Allgemeine Übersicht: Die IT2 Baseplate](#1-allgemeine-ubersicht-die-it2-baseplate)
-2. [Was du benötigst](#2-was-du-benotigst)
+1. [Allgemeine Übersicht: Die IT2 Baseplate](#1-allgemeine-übersicht-die-it2-baseplate)
+2. [Was du benötigst](#2-was-du-benötigst)
 3. [Allgemeine Montage: Baseplate-Segmente](#3-allgemeine-montage-baseplate-segmente)
-    * [3.1 Schritt 1: Installation der Schmelzeinsätze](#31-schritt-1-installation-der-schmelzeinsatze)
+    * [3.1 Schritt 1: Installation der Schmelzeinsätze](#31-schritt-1-installation-der-schmelzeinsätze)
     * [3.2 Schritt 2: Verbinden der Segmente](#32-schritt-2-verbinden-der-segmente)
     * [3.3 Schritt 3: Befestigen des IT2-Systems](#33-schritt-3-befestigen-des-it2-systems)
 4. [Letzter Schritt: Installation & Montage](#4-letzter-schritt-installation--montage)
     * [4.1 Montageanleitung: Wandmontage (Option A)](#41-montageanleitung-wandmontage-option-a)
-    * [4.2 Montageanleitung: Dartboard-Ständer (Option B)](#42-montageanleitung-dartboard-stander-option-b)
+    * [4.2 Montageanleitung: Dartboard-Ständer (Option B)](#42-montageanleitung-dartboard-ständer-option-b)
 5. [Pro-Tipps: Erweiterte Funktionen & Addons](#5-pro-tipps-erweiterte-funktionen--addons)
-    * [5.1 Schalldämmung](#51-schalldammung)
-    * [5.2 RGB-Ring-Erweiterung & Kamera-Blende](#52-rgb-ring-erweiterung--kamera-blende)
+    * [5.1 Schalldämmung](#51-schalldämmung-optionales-addon)
+    * [5.2 RGB-Ring-Erweiterung & Kamera-Blende](#52-rgb-ring-erweiterung--kamera-blende-in-arbeit)
     * [5.3 Kommende Funktionen (In Arbeit)](#53-kommende-funktionen-in-arbeit)
 
 ---
@@ -48,9 +48,13 @@ Die Baseplate nutzt die gleiche Hardware wie das restliche IT2-System, um alles 
 
 | Name | Typ | Wand Qty | Ständer Qty | Link | Kommentar |
 | ------------------ | ----------------------- | -------- | ----------- | ---- | --------------------------------------------------- |
-| Zylinderschrauben | M4x10mm (ISO4762/DIN912) | 8 | 8 | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79)<br>[Amazon.de](https://amzn.to/49r8kCE) | Für Montage und IT2-Befestigung. |
+| Zylinderschrauben | M4x10mm (ISO4762/DIN912) | 12 | 14 | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79)<br>[Amazon.de](https://amzn.to/49r8kCE) | Für Montage und IT2-Befestigung. |
 | M6 Schmelzeinsätze | M6 (8mm OD) | 3 | 7 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD) | **Pflicht** für Rota Locks. |
 | M4 Schmelzeinsätze ⚠️ | 6.3mm OD (max 9mm lang) | 8-16 | 8-16 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD)<br>[Amazon.de](https://amzn.to/4wZr2uZ) | 6mm OD passt auch. ⚠️ **Nur für Schmelzeinsatz-Version.** |
+
+> 🔩 **Rota Locks:** Die M6-Schmelzeinsätze sind für die Rota Locks - die M6-Schrauben mit Kunststoffaufsatz, die bei den meisten Dartscheiben auf der Rückseite dabei sind. **Schraub sie aus deiner Dartscheibe heraus und in die Baseplate hinein.** Hat deine Dartscheibe keine, druck die Kunststoffaufsätze selbst aus dem **Addons**-Bereich der Makerworld-Baseplate und nutze **M6-Sechskantschrauben mit 16 oder 20 mm Länge**.
+
+![rota_locks](images/05_baseplate/11_rota_locks.png)
 
 > 💡 **Tipp zur Wandmontage:** Für die Wandinstallation empfehlen wir **3x 4mm Holzschrauben** in ausreichender Länge (typisches Setup: 6mm Dübel mit 30-40mm Schrauben).
 
@@ -80,13 +84,17 @@ Wenn du die **Schmelzeinsatz-Version** nutzt, schmelze die M4-Einsätze in die v
 ### 3.2 Schritt 2: Verbinden der Segmente
 Die drei Montagearme werden über eine einfache **Face-to-Face Schraubverbindung** mit dem Mittelstück verbunden.
 1. Richte die Montagearme am Mittelstück aus.
-2. Befestige jeden Arm an den vorgesehenen Schraubpunkten.
+2. Schraub von der **Rückseite** des Mittelstücks **2× M4x10** (DIN912) pro Arm durch die schrägen Löcher in den Arm (**6 insgesamt**).
+
+![joining_segments](images/05_baseplate/06_joining_segments.png)
 
 ### 3.3 Schritt 3: Befestigen des IT2-Systems
 Es wird dringend empfohlen, dein fertig montiertes IT2-System an der Baseplate zu befestigen, bevor du diese an der Wand oder dem Ständer montierst. Du kannst diesen Schritt jedoch auch später durchführen.
 1. Platziere dein IT2-System (die drei mit dem Ring verbundenen Kameraarme) auf der Baseplate.
 2. Richte die Beine der Kameraarme an den Befestigungspunkten der Baseplate-Arme aus.
-3. Befestige das System mit **drei M4-Schrauben**.
+3. Schraub von vorne **2× M4x10** pro Bein in **zwei diagonale Löcher** (**6 insgesamt**). Jedes Bein hat 4 Löcher, aber zwei diagonale Schrauben reichen aus.
+
+![attach_it2](images/05_baseplate/07_attach_it2.png)
 
 ---
 
@@ -99,7 +107,7 @@ Die Montage der IT2 Baseplate an der Wand ist einfach und präzise.
 
 1.  **Bullseye finden:** Miss und markiere die offizielle Bullseye-Höhe (**1,73 m**) an deiner Wand.
 2.  **Positionierung:** Richte das Mittelloch der Baseplate an deiner Markierung aus. Falls möglich, kannst du den Mittelpunkt direkt mit einer Schraube befestigen - so lässt sich die Baseplate für eine perfekte Ausrichtung frei drehen.
-3.  **Ausrichtung:** Nutze die „LR“-Markierungen an den Armen, um einen der Arme entweder in Richtung des **11er-Segments** (Links) oder des **9er-Segments** (Rechts) zu positionieren.
+3.  **Ausrichtung:** Nutze die „LR“-Markierungen an den Armen, um einen der Arme entweder in Richtung des **11er-Segments** (Links) oder des **6er-Segments** (Rechts) zu positionieren. **Low Ceiling:** richte ihn stattdessen auf das **3er-Segment** (unten) aus.
 4.  **Nivellierung:** Verwende abschließend eine Wasserwaage an der Außenkante, um die Baseplate exakt zu nivellieren.
 5.  **Befestigung:** Schraube die Baseplate an den im Bild unten gezeigten Stellen an der Wand fest.
 
@@ -112,7 +120,11 @@ Diese Methode ermöglicht ein voll mobiles Setup. Die IT2 Baseplate verfügt üb
 
 1.  **Ausrichtung:** Richte die Montagelöcher der Baseplate an den Halterungen deines Ständers aus.
 2.  **Befestigung:** Nutze die mit deinem Ständer gelieferte Hardware oder M6-Schrauben, um die Baseplate zu fixieren.
-3.  **Stütze (Optional):** Wenn sich dein Setup kopflastig anfühlt, empfehlen wir die Nutzung der zusätzlichen Stütz-Addons aus dem Druckprofil (erfordert 2 zusätzliche M6 Schmelzeinsätze).
+3.  **Stütze (Optional):** Wenn sich dein Setup kopflastig anfühlt, druck die zwei **C-Halterungen** aus den Addons im Druckprofil. Sie greifen um das Rohr des Ständers und sorgen für **zwei zusätzliche Befestigungspunkte**. Die beiden Halterungen sind spiegelgleich - **nur die auf der Rohrseite gegenüber der Baseplate braucht die 2 zusätzlichen M6-Schmelzeinsätze**. Schraub die Halterung auf der Baseplate-Seite von hinten mit **2× M4x10** an den Baseplate-Arm und klemm dann die andere Halterung mit **2× M6x35** (in ihre Schmelzeinsätze) um das Rohr. Die M6x35-Schrauben liegen dem Winmau Xtreme Dartboard Stand 2 bei, du musst sie also nicht kaufen.
+
+![stand_mounting](images/05_baseplate/10_stand_mounting.png)
+
+> 💡 **Kamera-Ausrichtung:** Bei einem mobilen Ständer zeigt ein Arm auf das **3er-Segment** (unten) statt auf das 11er oder 6er.
 
 ---
 
@@ -129,6 +141,8 @@ Wenn du dich für die Nutzung der TPU-Dämpfer entscheidest, ändert sich der Vo
 1.  **Vorbereitung der Baseplate:** Nutze einen Schraubendreher und einen Hammer (oder ein ähnliches Werkzeug), um die vorperforierten Sollbruchstellen in der Mitte der Aussparungen herauszuschlagen.
 2.  **Dämpfer einsetzen:** Schraube die 3D-gedruckten TPU-Dämpfer in die Gewinde-Aussparungen.
 3.  **Montage:** Nutze die Löcher in der Mitte der TPU-Dämpfer, um die gesamte Einheit an der Wand zu befestigen.
+
+![dampener_install](images/05_baseplate/09_dampener_install.png)
 
 > ⚠️ **Wichtig:** Ziehe die Schrauben nicht zu fest an. Das TPU sollte sicher gehalten, aber nicht gequetscht oder übermäßig komprimiert werden, da dies den Dämpfungseffekt aufheben würde.
 

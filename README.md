@@ -69,7 +69,7 @@
 | ---- | -------- | ---- |
 | Hex Key Set | M4 and M2 screws | [Aliexpress](https://s.click.aliexpress.com/e/_c3OuwTrf) · [Amazon.de](https://amzn.to/4nWmdhU) |
 | Pliers / Side Cutters | Resizing camera frames | [Aliexpress](https://s.click.aliexpress.com/e/_c4NYxuoH) · [Amazon.de](https://amzn.to/3PBMeql) |
-| Soldering Iron | Heat inserts (heat insert version only) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://amzn.to/3PBMeql) |
+| Soldering Iron | Heat inserts (heat insert version only) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://link.amazon/B0cF42QVw) |
 
 > - 🖨️ Not using the Makerworld .3mf profiles? See the **[Printing Guide](PRINTING.md)**.
 > - 🧩 Extra parts (e.g. a closed screw lid for arm ends without cables): **[Alternative Files](Alternative%20Files/README.md)**.
@@ -116,11 +116,9 @@ Build **3 arms**. This is the same for every ring option.
 
 ### Winmau Plasma
 
-**①** Screw the 3 arms onto the Plasma ring with **M4** screws.
+**①** Screw the 3 arms onto the Plasma ring with **2× M4** screws per arm.
 
 <a href="images/04_options/01_plasma_mounting.png"><img src="images/04_options/01_plasma_mounting.png" width="600" alt="plasma_mounting"></a>
-
-> 💡 The Plasma power cable can be hidden inside the IT2 arms - guide coming soon.
 
 ### IT2 DIY Ring
 
@@ -132,13 +130,15 @@ Build **3 arms**. This is the same for every ring option.
 
 <a href="images/04_options/03_diy_led_install.png"><img src="images/04_options/03_diy_led_install.png" width="600" alt="led_install"></a>
 
-**③** Screw the 3 arms onto the ring with **M4** screws.
+**③** Screw the 3 arms onto the ring with **2× M4** screws per arm.
 
 <a href="images/04_options/04_diy_arm_mounting.png"><img src="images/04_options/04_diy_arm_mounting.png" width="600" alt="arm_mounting"></a>
 
+**④** Plug the LED strip's wire ends into the **DC socket**: red into **+**, black into **−**. Then connect the **12V power supply** (see [Electronics](#7-electronics--faq)).
+
 ### Target Corona
 
-**①** Screw the **bottom adapter parts** onto the 3 arms with **M4** screws.
+**①** Screw the **bottom adapter parts** onto the 3 arms with **2× M4** screws per arm.
 
 <a href="images/04_options/05_corona_adapter_prep.png"><img src="images/04_options/05_corona_adapter_prep.png" width="600" alt="corona_adapter_prep"></a>
 
@@ -153,8 +153,6 @@ Build **3 arms**. This is the same for every ring option.
 **④** Space the arms roughly **120°** apart - this saves fine-tuning later.
 
 <a href="images/04_options/08_corona_alignment.png"><img src="images/04_options/08_corona_alignment.png" width="600" alt="corona_alignment"></a>
-
-> 💡 The Corona power cable can be hidden inside the IT2 arms - guide coming soon.
 
 ### Low Ceiling DIY Ring
 
@@ -218,7 +216,7 @@ Using the Baseplate? → **[Baseplate Manual](BASEPLATE.md)**. Mounting directly
 | LED Strip | Auxmer 5000K 12V 9.6W | [Aliexpress](https://s.click.aliexpress.com/e/_c3z7FC4l) | Best color reproduction |
 | Power Supply | 12V 3A | [Aliexpress](https://s.click.aliexpress.com/e/_c2IYxq1R) | For the DIY LED strip |
 | DC Connector | 2.1mm DC socket | [Aliexpress](https://s.click.aliexpress.com/e/_c3L2uy4H) | Power supply → LEDs |
-| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB storage) | | Good price-to-performance |
+| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB storage) | [eBay](https://www.ebay.de/sch/i.html?_nkw=dell+wyse+5070) | Good price-to-performance |
 | Touchscreen | Anmite 16" | [Aliexpress](https://s.click.aliexpress.com/e/_c34qKHYZ) | Good price-to-performance |
 
 </details>

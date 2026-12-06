@@ -69,7 +69,7 @@
 | -------- | ----- | ---- |
 | Inbusschlüssel-Set | M4- und M2-Schrauben | [Aliexpress](https://s.click.aliexpress.com/e/_c3OuwTrf) · [Amazon.de](https://amzn.to/4nWmdhU) |
 | Zange / Seitenschneider | Kamera-Rahmen verkleinern | [Aliexpress](https://s.click.aliexpress.com/e/_c4NYxuoH) · [Amazon.de](https://amzn.to/3PBMeql) |
-| Lötkolben | Schmelzeinsätze (nur Heat-Insert-Version) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://amzn.to/3PBMeql) |
+| Lötkolben | Schmelzeinsätze (nur Heat-Insert-Version) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://link.amazon/B0cF42QVw) |
 
 > - 🖨️ Du nutzt nicht die Makerworld .3mf-Profile? Siehe **[Druckanleitung](PRINTING.md)**.
 > - 🧩 Zusatzteile (z. B. ein geschlossener Schraubdeckel für Arm-Enden ohne Kabel): **[Alternative Files](Alternative%20Files/README.md)**.
@@ -116,11 +116,9 @@ Baue **3 Arme**. Das ist bei jeder Ring-Option gleich.
 
 ### Winmau Plasma
 
-**①** Schraub die 3 Arme mit **M4**-Schrauben an den Plasma-Ring.
+**①** Schraub die 3 Arme mit je **2× M4**-Schrauben an den Plasma-Ring.
 
 <a href="images/04_options/01_plasma_mounting.png"><img src="images/04_options/01_plasma_mounting.png" width="600" alt="Plasma Montage"></a>
-
-> 💡 Das Plasma-Stromkabel lässt sich in den IT2-Armen verstecken - Anleitung folgt.
 
 ### IT2 DIY-Ring
 
@@ -132,13 +130,15 @@ Baue **3 Arme**. Das ist bei jeder Ring-Option gleich.
 
 <a href="images/04_options/03_diy_led_install.png"><img src="images/04_options/03_diy_led_install.png" width="600" alt="LED-Streifen einsetzen"></a>
 
-**③** Schraub die 3 Arme mit **M4**-Schrauben an den Ring.
+**③** Schraub die 3 Arme mit je **2× M4**-Schrauben an den Ring.
 
 <a href="images/04_options/04_diy_arm_mounting.png"><img src="images/04_options/04_diy_arm_mounting.png" width="600" alt="Arme montieren"></a>
 
+**④** Steck die Kabelenden des LED-Streifens in die **DC-Buchse**: Rot an **+**, Schwarz an **−**. Dann das **12V-Netzteil** anschließen (siehe [Elektronik](#7-elektronik--faq)).
+
 ### Target Corona
 
-**①** Schraub die **unteren Adapterteile** mit **M4**-Schrauben an die 3 Arme.
+**①** Schraub die **unteren Adapterteile** mit je **2× M4**-Schrauben an die 3 Arme.
 
 <a href="images/04_options/05_corona_adapter_prep.png"><img src="images/04_options/05_corona_adapter_prep.png" width="600" alt="Corona Adapter vorbereiten"></a>
 
@@ -153,8 +153,6 @@ Baue **3 Arme**. Das ist bei jeder Ring-Option gleich.
 **④** Verteil die Arme in etwa **120°** Abstand - das spart später Feinjustierung.
 
 <a href="images/04_options/08_corona_alignment.png"><img src="images/04_options/08_corona_alignment.png" width="600" alt="Corona Ausrichtung"></a>
-
-> 💡 Das Corona-Stromkabel lässt sich in den IT2-Armen verstecken - Anleitung folgt.
 
 ### Low Ceiling DIY-Ring
 
@@ -218,7 +216,7 @@ Mit Baseplate? → **[Baseplate Handbuch](BASEPLATE.de.md)**. Direktmontage? Wei
 | LED-Streifen | Auxmer 5000K 12V 9.6W | [Aliexpress](https://s.click.aliexpress.com/e/_c3z7FC4l) | Beste Farbwiedergabe |
 | Netzteil | 12V 3A | [Aliexpress](https://s.click.aliexpress.com/e/_c2IYxq1R) | Für den DIY-LED-Streifen |
 | DC-Anschluss | 2,1mm DC-Hohlbuchse | [Aliexpress](https://s.click.aliexpress.com/e/_c3L2uy4H) | Netzteil → LEDs |
-| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB Speicher) | | Gutes Preis-Leistungs-Verhältnis |
+| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB Speicher) | [eBay](https://www.ebay.de/sch/i.html?_nkw=dell+wyse+5070) | Gutes Preis-Leistungs-Verhältnis |
 | Touchscreen | Anmite 16" | [Aliexpress](https://s.click.aliexpress.com/e/_c34qKHYZ) | Gutes Preis-Leistungs-Verhältnis |
 
 </details>
