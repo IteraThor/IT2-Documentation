@@ -138,11 +138,17 @@ The back of the baseplate segments features **circular threaded recesses** desig
 #### Installation & Wall Mounting with Dampeners:
 If you choose to use the TPU dampeners, the wall mounting process changes:
 
-1.  **Prepare the Baseplate:** Use a screwdriver and a hammer (or a similar tool) to punch out the pre-perforated holes in the center of the baseplate recesses.
+1.  **Prepare the Baseplate:** On all three arms, punch out the pre-perforated disc in the center of the recess with a screwdriver and a hammer.
+
+![dampener_punch_out](images/05_baseplate/12_dampener_punch_out.png)
+
 2.  **Insert Dampeners:** Screw the 3D-printed TPU dampeners into the threaded recesses.
-3.  **Mounting:** Use the holes located in the center of the TPU dampeners to secure the entire assembly to the wall.
 
 ![dampener_install](images/05_baseplate/09_dampener_install.png)
+
+3.  **Mark the Holes:** Mark the three mounting points on the wall, preferably with the **drill template** from the Makerworld baseplate page.
+4.  **Drill:** In masonry, use **wall plugs** with matching wood screws. In a wooden wall, wood screws alone are enough.
+5.  **Mounting:** Screw the assembly to the wall through the holes in the center of the TPU dampeners.
 
 > ⚠️ **Important:** Do not over-tighten the screws. The TPU should be held securely but must not be crushed or overly compressed, as this would negate the dampening effect.
 

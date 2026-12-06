@@ -138,11 +138,17 @@ De achterkant van de baseplate-segmenten is voorzien van **ronde uitsparingen me
 #### Installatie & Wandmontage met dempers:
 Als je ervoor kiest om de TPU-dempers te gebruiken, verandert het proces van wandmontage:
 
-1.  **Baseplate voorbereiden:** Gebruik een schroevendraaier en een hamer (of vergelijkbaar gereedschap) om de voorgeperforeerde gaten in het midden van de baseplate-uitsparingen eruit te slaan.
+1.  **Baseplate voorbereiden:** Sla op alle drie de armen met een schroevendraaier en een hamer het voorgeperforeerde schijfje in het midden van de uitsparing eruit.
+
+![dampener_punch_out](images/05_baseplate/12_dampener_punch_out.png)
+
 2.  **Dempers plaatsen:** Schroef de 3D-geprinte TPU-dempers in de uitsparingen met schroefdraad.
-3.  **Montage:** Gebruik de gaten in het midden van de TPU-dempers om het geheel aan de muur te bevestigen.
 
 ![dampener_install](images/05_baseplate/09_dampener_install.png)
+
+3.  **Gaten markeren:** Markeer de drie bevestigingspunten op de muur, bij voorkeur met de **boormal** van de Makerworld-pagina van de baseplate.
+4.  **Boren:** In steen gebruik je **pluggen** met passende houtschroeven. In een houten wand zijn houtschroeven alleen genoeg.
+5.  **Montage:** Schroef het geheel via de gaten in het midden van de TPU-dempers aan de muur.
 
 > ⚠️ **Belangrijk:** Draai de schroeven niet te vast aan. Het TPU moet stevig vastzitten, maar mag niet geplet of overmatig samengedrukt worden, omdat dit het dempende effect teniet zou doen.
 

@@ -138,11 +138,17 @@ Die Rückseite der Baseplate-Segmente verfügt über **kreisförmige Gewinde-Aus
 #### Installation & Wandmontage mit Dämpfern:
 Wenn du dich für die Nutzung der TPU-Dämpfer entscheidest, ändert sich der Vorgang der Wandmontage:
 
-1.  **Vorbereitung der Baseplate:** Nutze einen Schraubendreher und einen Hammer (oder ein ähnliches Werkzeug), um die vorperforierten Sollbruchstellen in der Mitte der Aussparungen herauszuschlagen.
+1.  **Vorbereitung der Baseplate:** Schlage an allen drei Armen mit einem Schraubendreher und einem Hammer die vorperforierte Scheibe in der Mitte der Aussparung heraus.
+
+![dampener_punch_out](images/05_baseplate/12_dampener_punch_out.png)
+
 2.  **Dämpfer einsetzen:** Schraube die 3D-gedruckten TPU-Dämpfer in die Gewinde-Aussparungen.
-3.  **Montage:** Nutze die Löcher in der Mitte der TPU-Dämpfer, um die gesamte Einheit an der Wand zu befestigen.
 
 ![dampener_install](images/05_baseplate/09_dampener_install.png)
+
+3.  **Bohrlöcher markieren:** Markiere die drei Befestigungspunkte an der Wand, am besten mit der **Bohrschablone** von der Makerworld-Seite der Baseplate.
+4.  **Bohren:** In Mauerwerk nutzt du **Dübel** mit passenden Holzschrauben. In einer Holzwand reichen Holzschrauben allein.
+5.  **Montage:** Schraube die Einheit durch die Löcher in der Mitte der TPU-Dämpfer an die Wand.
 
 > ⚠️ **Wichtig:** Ziehe die Schrauben nicht zu fest an. Das TPU sollte sicher gehalten, aber nicht gequetscht oder übermäßig komprimiert werden, da dies den Dämpfungseffekt aufheben würde.
 
