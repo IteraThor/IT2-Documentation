@@ -52,6 +52,8 @@ Die Baseplate nutzt die gleiche Hardware wie das restliche IT2-System, um alles 
 | M6 Schmelzeinsätze | M6 (8mm OD) | 3 | 7 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD) | **Pflicht** für Rota Locks. |
 | M4 Schmelzeinsätze ⚠️ | 6.3mm OD (max 9mm lang) | 8-16 | 8-16 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD)<br>[Amazon.de](https://amzn.to/4wZr2uZ) | 6mm OD passt auch. ⚠️ **Nur für Schmelzeinsatz-Version.** |
 
+> ⚡ **Elektronik:** Für Kameras, PC und Netzteil siehe **[7. Elektronik & FAQ](README.de.md#7-elektronik--faq)** im Hauptmanual.
+
 > 🔩 **Rota Locks:** Die M6-Schmelzeinsätze sind für die Rota Locks - die M6-Schrauben mit Kunststoffaufsatz, die bei den meisten Dartscheiben auf der Rückseite dabei sind. **Schraub sie aus deiner Dartscheibe heraus und in die Baseplate hinein.** Hat deine Dartscheibe keine, druck die Kunststoffaufsätze selbst aus dem **Addons**-Bereich der Makerworld-Baseplate und nutze **M6-Sechskantschrauben mit 16 oder 20 mm Länge**.
 
 ![rota_locks](images/05_baseplate/11_rota_locks.png)

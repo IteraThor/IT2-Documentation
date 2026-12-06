@@ -52,6 +52,8 @@ De Baseplate is ontworpen om dezelfde hardware te gebruiken als de rest van het 
 | M6 Heat Inserts | M6 (8mm OD) | 3 | 7 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD) | **Verplicht** voor Rota Locks. |
 | M4 Heat Inserts ⚠️ | 6.3mm OD (max 9mm long) | 8-16 | 8-16 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD)<br>[Amazon.nl](https://amzn.to/4wZr2uZ) | 6mm OD past ook. ⚠️ **Alleen voor Heat Insert versie.** |
 
+> ⚡ **Elektronica:** Voor de camera's, pc en voeding, zie **[7. Elektronica & FAQ](README.nl.md#7-elektronica--faq)** in de hoofdhandleiding.
+
 > 🔩 **Rota Locks:** De M6 heat inserts zijn voor de Rota Locks - de M6-schroeven met kunststof kop die bij de meeste dartborden op de achterkant zitten. **Schroef ze uit je dartbord en draai ze in de baseplate.** Heeft je dartbord ze niet, print de kunststof koppen dan zelf uit de **Addons**-sectie van de Makerworld-baseplate en gebruik **M6-zeskantschroeven van 16 of 20 mm lang**.
 
 ![rota_locks](images/05_baseplate/11_rota_locks.png)
