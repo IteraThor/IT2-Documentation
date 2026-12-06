@@ -1,313 +1,220 @@
+![IT2 - Modular Autodarts Scoring System](images/banner.png)
+
 # IT2 - Autodarts Scoring System Handbuch
 
 [![Discord](https://img.shields.io/badge/Discord-Server%20beitreten-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/invite/pZAjmwV5kE)
 
-> 🌍 **Dieses Handbuch ist auch in anderen Sprachen verfügbar:** [English](README.md) | [Nederlands](README.nl.md)  
-> 🛠️ **Optionales Upgrade:** Suchst du die Montageplatte? [Hier geht es zum IT2 Baseplate Handbuch](BASEPLATE.de.md)
-> ---
-> *Hinweis: Da ich dieses Projekt alleine leite, nutze ich KI-Unterstützung für die Fleißarbeit an der Dokumentation – vor allem für die Verlinkungen und den Satzbau. Mein Fokus liegt aktuell darauf, alle technischen Inhalte schnell bereitzustellen, damit ihr mit dem Bauen loslegen könnt. Ein gründliches Proof-Reading und das "Ausbügeln" der Formulierungen mache ich später. Falls euch in der Zwischenzeit etwas unklar vorkommt, sag mir bitte auf Discord Bescheid!*
+> 📥 **[Download auf Makerworld](https://makerworld.com/en/models/1334165)** · 🛠️ Optional: **[Baseplate Handbuch](BASEPLATE.de.md)** · 🌍 [English](README.md) | [Nederlands](README.nl.md)
+>
+> *Ein-Mann-Projekt - die Doku ist teilweise KI-unterstützt und wird noch verfeinert. Etwas unklar? Sag mir auf Discord Bescheid.*
 
-Willkommen beim offiziellen Handbuch für das IT2 Autodarts Scoring System. Diese Anleitung führt dich durch den gesamten Montageprozess.
+Ein schlanker, ohne Supports druckbarer Lichtring mit verdeckter Kabelführung. Passt zum **Winmau Plasma**, **Target Corona** oder dem **IT2 DIY-Ring**, als **Heat-Insert-** oder **selbstschneidende** Version.
 
-> 📥 **Dateien herunterladen:** [IT2 System auf Makerworld](https://makerworld.com/en/models/1334165)
+<a href="images/01_overview/dimensions.png"><img src="images/01_overview/dimensions.png" width="600" alt="Abmessungen"></a>
 
-![dimensions](images/01_overview/dimensions.png)
-
----
-## Inhaltsverzeichnis
-1. [Allgemeine Übersicht](#1-allgemeine-übersicht)
-2. [Was du benötigst](#2-was-du-benötigst)
-    * [2.1 Hardware (Erforderlich)](#21-hardware-erforderlich)
-    * [2.2 Erforderliches Werkzeug](#22-erforderliches-werkzeug)
-3. [Allgemeine Montage: Kamera-Arme](#3-allgemeine-montage-kamera-arme)
-    * [3.1 Schritt 1: Kamera-Vorbereitung & Größenanpassung](#31-schritt-1-kamera-vorbereitung--größenanpassung)
-    * [3.2 Schritt 2: Vorbereitung der Schmelzeinsätze](#32-schritt-2-vorbereitung-der-schmelzeinsätze)
-    * [3.3 Schritt 3: Kamera-Installation & Verschluss](#33-schritt-3-kamera-installation--verschluss)
-4. [Aufbau-Optionen: Wähle deinen Weg](#4-aufbau-optionen-wähle-deinen-weg)
-    * [4.1 Option 1: Winmau Plasma Lichtring](#41-option-1-winmau-plasma-lichtring)
-    * [4.2 Option 2: IT2 DIY Lichtring](#42-option-2-it2-diy-lichtring)
-    * [4.3 Option 3: Target Corona Lichtring](#43-option-3-target-corona-lichtring)
-    * [4.4 Option 4: IT2 DIY Low Ceiling Lichtring](#44-option-4-it2-diy-low-ceiling-lichtring)
-5. [Vor der Installation: Kamera-Positionierung](#5-vor-der-installation-kamera-positionierung)
-6. [Letzter Schritt: Installation & Wandmontage](#6-letzter-schritt-installation--wandmontage)
-    * [6.1 Montageanleitung: Direkte Wandmontage (Option A)](#61-montageanleitung-direkte-wandmontage-option-a)
-    * [6.2 Montageanleitung: Baseplate-Montage (Option B)](#62-montageanleitung-baseplate-montage-option-b)
-7. [Profi-Tipps & Fehlerbehebung](#7-profi-tipps--fehlerbehebung)
-    * [7.1 Best Practices für die Montage](#71-best-practices-für-die-montage)
-    * [7.2 Verstecken des Winmau Plasma Stromkabels](#72-verstecken-des-winmau-plasma-stromkabels)
-    * [7.3 Verstecken des Target Corona Stromkabels](#73-verstecken-des-target-corona-stromkabels)
-8. [Empfohlene Elektronik](#8-empfohlene-elektronik)
-9. [FAQ](#9-faq)
-10. [Licensing & Community Support](#10-licensing--community-support)
-
+## Inhalt
+1. [Was du brauchst](#1-was-du-brauchst)
+2. [Kamera-Arme](#2-kamera-arme)
+3. [Wähle deinen Ring](#3-wähle-deinen-ring)
+4. [Kamera-Ausrichtung](#4-kamera-ausrichtung)
+5. [Wandmontage](#5-wandmontage)
+6. [Tipps](#6-tipps)
+7. [Elektronik & FAQ](#7-elektronik--faq)
+8. [Lizenz](#8-lizenz)
 
 ---
 
-## 1. Allgemeine Übersicht
+## 1. Was du brauchst
 
-### Hauptmerkmale
-*   **Schlankes Design** - Der bisher schmalste 3D-gedruckte LED-Lichtring (Stand 2026).
-*   **Verdeckte Kabelführung** - Interne Kanäle für eine saubere Optik. Passt ohne Modifikationen für Corona- oder Plasma-Stromanschlüsse.
-*   **Druck ohne Supports** - Für null Supports optimiert, um Materialabfall und Druckzeit zu minimieren.
-*   **Universelle Kompatibilität** - Native Unterstützung für Winmau Plasma, Target Corona und IT2 DIY-Ringe.
-*   **Flexible Montage** - Wähle zwischen der **Heat-Insert-Version** oder der **selbstschneidenden Version** (keine Schmelzeinsätze erforderlich).
-*   **Minimalistische Hardware** - Gebaut mit nur 12x M4x10mm Schrauben und 6x M2x6mm Schrauben.
+| Teil | Typ | Menge | Link |
+| ---- | --- | ----- | ---- |
+| Zylinderschrauben | M4x10mm (ISO4762/DIN912) | 12 | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79) · [Amazon.de](https://amzn.to/49r8kCE) |
+| Zylinderschrauben | M2x6mm (ISO4762/DIN912) | 6 | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79) · [Amazon.de](https://amzn.to/4u4l5du) |
+| M4 Schmelzeinsätze ⚠️ | 6,3mm AD (6mm passt auch), max. 9mm lang | 12 | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD) · [Amazon.de](https://amzn.to/4wZr2uZ) |
 
----
+⚠️ Schmelzeinsätze: **nur für die Heat-Insert-Version**.
 
-## 2. Was du benötigst
+| Werkzeug | Wofür | Link |
+| -------- | ----- | ---- |
+| Inbusschlüssel-Set | M4- und M2-Schrauben | [Aliexpress](https://s.click.aliexpress.com/e/_c3OuwTrf) · [Amazon.de](https://amzn.to/4nWmdhU) |
+| Zange / Seitenschneider | Kamera-Rahmen verkleinern | [Aliexpress](https://s.click.aliexpress.com/e/_c4NYxuoH) · [Amazon.de](https://amzn.to/3PBMeql) |
+| Lötkolben | Schmelzeinsätze (nur Heat-Insert-Version) | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn) · [Amazon.de](https://amzn.to/3PBMeql) |
 
-> **Hinweis:** Viele der unten aufgeführten Produktlinks sind Affiliate-Links. Wenn du über diese Links kaufst, erhalte ich eine kleine Provision ohne zusätzliche Kosten für dich, was die Entwicklung dieses Projekts unterstützt.
-
-> 🖨️ **3D-Druck:** Wenn du nicht die Makerworld .3mf-Profile nutzt, schau dir bitte den **[Universal Printing Guide](PRINTING.md)** für empfohlene Einstellungen und Materialien an.
-
-### 2.1 Hardware (Erforderlich)
-
-| Teil-Name           | Typ                       | Menge | Link | Kommentar                                                                                                |
-| ------------------- | ------------------------- | ----- | ---- | -------------------------------------------------------------------------------------------------------- |
-| Zylinderschrauben   | M4x10mm (ISO4762/DIN912)  | 12    | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79)<br>[Amazon.de](https://amzn.to/49r8kCE) | Erforderlich für den Großteil der Montage.                                                               |
-| Zylinderschrauben   | M2x6mm (ISO4762/DIN912)   | 6     | [Aliexpress](https://s.click.aliexpress.com/e/_c4WUfT79)<br>[Amazon.de](https://amzn.to/4u4l5du) | Kameraschrauben.                                                                                         |
-| M4 Schmelzeinsätze ⚠️ | 6,3mm AD (max 9mm lang)   | 12    | [Aliexpress](https://s.click.aliexpress.com/e/_c3iaYfkD)<br>[Amazon.de](https://amzn.to/4wZr2uZ) | 6mm AD passt auch. <br><br>⚠️ **Nur für die Heat-Insert-Druckversion erforderlich.**                     |
-> 💡 **Suchst du Empfehlungen für sonstige Hardware?** [Empfohlene Elektronik & Zubehör ansehen](#8-empfohlene-elektronik)
-
-### 2.2 Erforderliches Werkzeug
-
-| Werkzeug               | Link                                 | Zweck                                                                    |
-| ---------------------- | ------------------------------------ | ------------------------------------------------------------------------ |
-| Inbusschlüssel-Set     | [Aliexpress](https://s.click.aliexpress.com/e/_c3OuwTrf)<br>[Amazon.de](https://amzn.to/4nWmdhU) | Für M4 und M2 Zylinderschrauben.                                         |
-| Zange / Seitenschneider| [Aliexpress](https://s.click.aliexpress.com/e/_c4NYxuoH)<br>[Amazon.de](https://amzn.to/3PBMeql) | Zum Anpassen der Kamera-Rahmen von 38x38 auf 32x32.                      |
-| Lötkolben              | [Aliexpress](https://s.click.aliexpress.com/e/_c3Jtjkzn)<br>[Amazon.de](https://amzn.to/3PBMeql) | Zum Einschmelzen der M4 Schmelzeinsätze (nur Heat-Insert-Version).          |
+> - 🖨️ Du nutzt nicht die Makerworld .3mf-Profile? Siehe **[Druckanleitung](PRINTING.md)**.
+> - 🧩 Zusatzteile (z. B. ein geschlossener Schraubdeckel für Arm-Enden ohne Kabel): **[Alternative Files](Alternative%20Files/README.md)**.
+> - 💸 Einige Links sind Affiliate-Links - sie unterstützen das Projekt ohne Mehrkosten für dich.
 
 ---
 
-## 3. Allgemeine Montage: Kamera-Arme
+## 2. Kamera-Arme
 
-Bevor du deine spezifische Version (DIY, Winmau Plasma oder Target Corona) baust, musst du die drei Kamera-Arme vorbereiten und zusammenbauen. Dieser Prozess ist für alle Versionen identisch.
+Baue **3 Arme**. Das ist bei jeder Ring-Option gleich.
 
-### 3.1 Schritt 1: Kamera-Vorbereitung & Größenanpassung
-> Einige Kameras werden mit einem 38x38mm Montagerahmen geliefert. Um sie passend zu machen, musst du den **äußeren Rahmen abbrechen**, um sie auf **32x32mm** zu verkleinern.
+**① Kamera verkleinern** - brich den perforierten Rahmenrand mit einer Zange ab (38 → 32 mm). Nur nötig, wenn deine Kamera den größeren Rahmen hat.
 
-*   Brich die perforierten Kanten vorsichtig mit einer Zange ab.
+<a href="images/03_general/01_camera_resize.png"><img src="images/03_general/01_camera_resize.png" width="600" alt="Kamera verkleinern"></a>
 
-![camera-resize](images/03_general/01_camera_resize.png)
+**② Schmelzeinsätze** - schmelze die M4-Einsätze in Arm und Kopf ein. *Selbstschneidende Version: diesen Schritt überspringen.*
 
-### 3.2 Schritt 2: Vorbereitung der Schmelzeinsätze
-> **Selbstschneidende Version:** Wenn du diese Version gedruckt hast, kannst du diesen Schritt überspringen.
+<a href="images/03_general/02_heat_inserts.png"><img src="images/03_general/02_heat_inserts.png" width="600" alt="Schmelzeinsätze"></a>
 
-Schmelze die **M4 Schmelzeinsätze** mit einem Lötkolben in die Löcher der Kamera-Arme und -Köpfe ein, wie im Bild unten gezeigt.
+**③ Kopf + Arm** - **2× M4**. Zieh das USB-Kabel durch den internen Kanal und steck es in den 4-Pin-Anschluss der Kamera.
 
-![heat_inserts](images/03_general/02_heat_inserts.png)
+<a href="images/03_general/03_arm_assembly.png"><img src="images/03_general/03_arm_assembly.png" width="400" alt="Kopf und Arm"></a>
 
-### 3.3 Schritt 3: Kamera-Installation & Verschluss
-**1. Montage von Kopf & Arm**  
-Verbinde den Kamerakopf und den Arm mit zwei **M4 Schrauben**. Ziehe danach das USB-Kabel durch den internen Kanal des Gehäuses und schließe es an den 4-Pin-Anschluss der Kamera an.
+**④ Kamera + Lens Hood** - befestige die Kamera-Platine mit **2× M2** (selbstschneidend, zwei reichen absichtlich). Dreh die Lens Hood im Uhrzeigersinn in den Deckel und klick den Deckel auf den Kopf. *Im Druckprofil gibt es zwei Lens-Hood-Designs - wähle eins.*
 
-![arm_assembly](images/03_general/03_arm_assembly.png)
+<a href="images/03_general/04_lens_hood.png"><img src="images/03_general/04_lens_hood.png" width="600" alt="Lens Hood"></a>
 
-**2. Montage der Kamera**  
-Befestige die Kamera-Platine mit zwei **M2 Schrauben**. 
+**Ergebnis: 3 fertige Arme**
 
-> **Hinweis:** Diese Löcher sind selbstschneidend. Die Verwendung von nur zwei Schrauben wird empfohlen und ist beabsichtigt.
-
-**3. Lens Hood & Verschluss**  
-Drehe die Lens Hood im Uhrzeigersinn in den Kameradeckel (Twist-Lock) und klicke den Deckel anschließend auf den Kopf.
-> **Tip:** Wähle zwischen den zwei verschiedenen Lens-Hood-Designs, die im Druckprofil enthalten sind.
-
-![lens_hood](images/03_general/04_lens_hood.png)
-
-**Endergebnis von Phase 1**  
-Nach Abschluss dieser Schritte solltest du drei vollständig montierte Kamera-Arme bereit für die Installation haben.
-
-[<img src="images/03_general/05_result_phase1.png" width="200" alt="vollständig montierte Kamera-Arme">](images/03_general/05_result_phase1.png)
+[<img src="images/03_general/05_result_phase1.png" width="200" alt="fertig montierte Kamera-Arme">](images/03_general/05_result_phase1.png)
 
 ---
 
-## 4. Aufbau-Optionen: Wähle deinen Weg
+## 3. Wähle deinen Ring
 
-Nachdem deine Kamera-Arme vorbereitet sind, wähle die Aufbauanleitung, die zu deinem Setup passt.
+<table>
+  <tr>
+    <td align="center"><a href="#winmau-plasma"><img src="images/00_thumbnails/plasma.jpg" width="240" alt="Winmau Plasma"><br><b>Winmau Plasma</b></a></td>
+    <td align="center"><a href="#it2-diy-ring"><img src="images/00_thumbnails/diy.jpg" width="240" alt="IT2 DIY-Ring"><br><b>IT2 DIY-Ring</b></a></td>
+    <td align="center"><a href="#target-corona"><img src="images/00_thumbnails/corona.jpg" width="240" alt="Target Corona"><br><b>Target Corona</b></a></td>
+    <td align="center"><a href="#low-ceiling-diy-ring"><img src="images/00_thumbnails/low_ceiling.jpg" width="240" alt="Low Ceiling DIY-Ring"><br><b>Low Ceiling DIY</b></a></td>
+  </tr>
+</table>
 
-### 4.1 Option 1: Winmau Plasma Lichtring
+### Winmau Plasma
 
-> **Pro-Tipp:** Du hast die Möglichkeit, das Stromkabel des Winmau Plasma durch die internen Kanäle des IT2-Systems zu führen, um eine noch sauberere Optik zu erzielen. Dies erfordert einige zusätzliche Schritte - siehe [Abschnitt 7.2: Verstecken des Winmau Plasma Stromkabels](#72-verstecken-des-winmau-plasma-stromkabels) für Details.
+**①** Schraub die 3 Arme mit **M4**-Schrauben an den Plasma-Ring.
 
-**Schritt 1: Montage der Arme**  
-Befestige die drei [vorbereiteten Kamera-Arme](#3-allgemeine-montage-kamera-arme) an den vorgesehenen Positionen auf dem Winmau Plasma Ring. Die IT2-Arme sind so konzipiert, dass sie perfekt auf das Profil des Plasma passen. Verwende M4 Schrauben, um sie zu sichern.  
+<a href="images/04_options/01_plasma_mounting.png"><img src="images/04_options/01_plasma_mounting.png" width="600" alt="Plasma Montage"></a>
 
-![plasma_mounting](images/04_options/01_plasma_mounting.png)
+> 💡 Das Plasma-Stromkabel lässt sich in den IT2-Armen verstecken - Anleitung folgt.
 
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis) | **Nächster Schritt: [5. Vor der Installation: Kamera-Positionierung](#5-vor-der-installation-kamera-positionierung)**
+### IT2 DIY-Ring
 
----
+**①** Verbinde die Ringsegmente (Schwalbenschwänze). Achte auf festen Sitz.
 
-### 4.2 Option 2: IT2 DIY Lichtring
+<a href="images/04_options/02_diy_ring_assembly.png"><img src="images/04_options/02_diy_ring_assembly.png" width="600" alt="Ring zusammenbauen"></a>
 
-**Schritt 1: Zusammenbau des Rings**  
-Verbinde die 3D-gedruckten Segmente des IT2 DIY Lichtrings. Achte auf eine feste Verbindung, um die Stabilität zu gewährleisten.
+**②** Drück den LED-Streifen in den Kanal. **Fang unten an**, damit das Stromkabel dort austritt.
 
-![ring_dovetail](images/04_options/02_diy_ring_assembly.png)
+<a href="images/04_options/03_diy_led_install.png"><img src="images/04_options/03_diy_led_install.png" width="600" alt="LED-Streifen einsetzen"></a>
 
-**Schritt 2: LED-Installation**  
-Installiere den **LED-Streifen** in den dafür vorgesehenen Kanal des Rings. Beginne unten, damit das Stromkabel sauber weggeführt werden kann.
+**③** Schraub die 3 Arme mit **M4**-Schrauben an den Ring.
 
-![led_install](images/04_options/03_diy_led_install.png)
+<a href="images/04_options/04_diy_arm_mounting.png"><img src="images/04_options/04_diy_arm_mounting.png" width="600" alt="Arme montieren"></a>
 
-**Schritt 3: Befestigung der Arme**  
-Sichere die Kamera-Arme an den integrierten Montagepunkten des DIY-Rings mit M4 Schrauben.
+### Target Corona
 
-![arm_mounting](images/04_options/04_diy_arm_mounting.png)
+**①** Schraub die **unteren Adapterteile** mit **M4**-Schrauben an die 3 Arme.
 
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis) | **Nächster Schritt: [5. Vor der Installation: Kamera-Positionierung](#5-vor-der-installation-kamera-positionierung)**
+<a href="images/04_options/05_corona_adapter_prep.png"><img src="images/04_options/05_corona_adapter_prep.png" width="600" alt="Corona Adapter vorbereiten"></a>
 
----
+**②** Leg den Corona-Ring in die Vertiefungen der Adapter.
 
-### 4.3 Option 3: Target Corona Lichtring
+<a href="images/04_options/06_corona_ring_mounting.png"><img src="images/04_options/06_corona_ring_mounting.png" width="600" alt="Corona Ring einlegen"></a>
 
-**Schritt 1: Vorbereitung der Adapter**  
-Installiere den **unteren Teil des IT2 Corona Adapters** an den drei [vorbereiteten Kamera-Armen](#3-allgemeine-montage-kamera-arme) mit M4 Schrauben. 
+**③** Hak die **oberen Adapterteile** in den Ring ein und lass sie einrasten.
 
-![corona_adapter_prep](images/04_options/05_corona_adapter_prep.png)
+<a href="images/04_options/07_corona_adapter_hook.png"><img src="images/04_options/07_corona_adapter_hook.png" width="600" alt="Adapter einrasten"></a>
 
-**Schritt 2: Montage & Ausrichtung**  
-Setze den Target Corona Ring in die Vertiefungen der installierten unteren Adapterteile. 
+**④** Verteil die Arme in etwa **120°** Abstand - das spart später Feinjustierung.
 
-![corona_ring_mounting](images/04_options/06_corona_ring_mounting.png)
+<a href="images/04_options/08_corona_alignment.png"><img src="images/04_options/08_corona_alignment.png" width="600" alt="Corona Ausrichtung"></a>
 
-Hake dann den **oberen Teil des Adapters** in den Ring ein und lass ihn einrasten. 
+> 💡 Das Corona-Stromkabel lässt sich in den IT2-Armen verstecken - Anleitung folgt.
 
-![corona_adapter_hook](images/04_options/07_corona_adapter_hook.png)
+### Low Ceiling DIY-Ring
 
-> **Tipp:** Versuche, die Adapter beim Einrasten in einem ungefähren **120-Grad-Abstand** zu positionieren. Dies minimiert den Aufwand für die spätere Feinjustierung.
+Für Decken ab **2,00 m**. Aufbau wie beim [IT2 DIY-Ring](#it2-diy-ring).
 
-![corona_alignment](images/04_options/08_corona_alignment.png)
+> ⚠️ Dieser Ring hat **6 verschiedene Segment-Typen** - die 3 Arm-Segmente unterscheiden sich vom Standard-Ring (zwei sind gespiegelt und kürzer). **Leg vor dem Verbinden alle Teile in der richtigen Reihenfolge aus** - verbundene Schwalbenschwänze lassen sich kaum wieder lösen.
 
-> **Pro-Tipp:** Du hast die Möglichkeit, das Stromkabel des Target Corona durch die internen Kanäle des IT2-Systems zu führen, um eine noch sauberere Optik zu erzielen. Dies erfordert einige zusätzliche Schritte - siehe [Abschnitt 7.3: Verstecken des Target Corona Stromkabels](#73-verstecken-des-target-corona-stromkabels) für Details.
-
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis) | **Nächster Schritt: [5. Vor der Installation: Kamera-Positionierung](#5-vor-der-installation-kamera-positionierung)**
-
----
-
-### 4.4 Option 4: IT2 DIY Low Ceiling Lichtring
-
-> Diese Version wurde speziell für Räume mit geringer Deckenhöhe entwickelt. Sie erfordert eine Deckenhöhe von mindestens **2,00m**.
-
-**Montageanleitung**  
-Die Montage-Logik für diese Version ist identisch mit dem Standard-DIY-Ring. Bitte folge den detaillierten **[Schritt-für-Schritt-Anweisungen in Abschnitt 4.2](#42-option-2-it2-diy-lichtring)**.
-
-> 💡 **Tipp:** Im Gegensatz zum Standard-Ring besteht die Low-Ceiling-Version aus **6 verschiedenen Segment-Typen**. Beachte bitte, dass alle drei Segmente, die an den Kameras montiert werden, anders sind als bei der Standard-Version – zwei davon sind gespiegelt und kürzer, um den Deckenabstand einzuhalten. Lege vor dem Verbinden der Schwalbenschwänze alle Teile in der richtigen Reihenfolge auf den Boden, um Fehler in der Sequenz zu vermeiden. Einmal verbunden, lassen sich die Teile oft nur sehr schwer und nicht ohne Risiko einer Beschädigung wieder auseinanderziehen.
-
-**Endergebnis**  
-Nach dem Zusammenbau sollte dein Low Ceiling Lichtring wie folgt aussehen:
-
-![low_ceiling_assembly](images/04_options/09_low_ceiling_assembly.png)
-
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis) | **Nächster Schritt: [5. Vor der Installation: Kamera-Positionierung](#5-vor-der-installation-kamera-positionierung)**
+<a href="images/04_options/09_low_ceiling_assembly.png"><img src="images/04_options/09_low_ceiling_assembly.png" width="600" alt="Low Ceiling Ring"></a>
 
 ---
 
-## 5. Vor der Installation: Kamera-Positionierung
+## 4. Kamera-Ausrichtung
 
-Bevor du dein System montierst, musst du dich für die Ausrichtung deiner Kamera-Arme entscheiden. 
+Richte einen Arm auf das **11er**- oder **6er**-Segment aus ([Autodarts-Richtlinien](https://autodarts.diy/getting-started/camera-positioning/)). **Low Ceiling** oder **Dartständer:** nutze das **3er**-Segment.
 
-> **Kamera-Positionierung**  
-> Richte die Kamera-Arme auf die **11- oder 6-Uhr**-Segmente aus, um eine optimale Erkennung zu gewährleisten ([Offizielle Autodarts-Richtlinien](https://autodarts.diy/getting-started/camera-positioning/)).  
-> **Hinweis:** Die **Low-Ceiling**- oder **Dartständer**-Version nutzt stattdessen das **3-Uhr**-Segment.
-
-![camera_positions](images/01_overview/camera_positions.png)
+<a href="images/01_overview/camera_positions.png"><img src="images/01_overview/camera_positions.png" width="800" alt="Kamera-Positionen"></a>
 
 ---
 
-## 6. Letzter Schritt: Installation & Wandmontage
+## 5. Wandmontage
 
-Das IT2-System bietet zwei Hauptinstallationswege, je nach deinen Anforderungen an Ästhetik, Montageaufwand und Wandschutz.
+| | **Direkt an die Wand** | **[IT2 Baseplate](BASEPLATE.de.md)** |
+| - | - | - |
+| Löcher | 6 für die Arme + 2 für die Dartboard-Aufhängung | 3 |
+| Ausrichtung | Bohrschablone oder Messen | Integriert |
+| Extras | Wenigste Teile, sitzt bündig | Schalldämpfung, Dartständer-Kompatibilität |
 
-### Option A: Direktmontage
-In dieser Konfiguration wird das IT2-System direkt an der Wand montiert. Dies erfordert das Bohren von **6 Löchern** für die Arme sowie **2 weitere Löcher für die Dartboard-Aufhängung** (falls noch nicht vorhanden).
-*   **Vorteile:** Weniger Teile zum Zusammenbauen; minimaler Platzbedarf; das System sitzt bündig an der Wand.
-*   **Nadeln:** Erfordert mehr Bohrpunkte in der Wand; die Positionen für die Beine müssen manuell durch Messen, Anzeichnen oder eine Bohrschablone ermittelt werden.
+Mit Baseplate? → **[Baseplate Handbuch](BASEPLATE.de.md)**. Direktmontage? Weiterlesen.
 
-### Option B: IT2 Baseplate
-Die **[IT2 Baseplate](BASEPLATE.de.md)** ist eine optionale Einheit, die den Installationsprozess vereinfacht und zusätzliche Funktionen wie Schallschutz und native Ständer-Kompatibilität bietet.
+### Option 1: Bohrschablone (empfohlen)
 
-Detaillierte Schritt-für-Schritt-Anweisungen zur Montage und Ausrichtung der Baseplate findest du im **[IT2 Baseplate Handbuch](BASEPLATE.de.md)**.
+1. Zentriere die Schablone auf der Bullseye-Höhe (**1,73 m**).
+2. Richte sie mit der Wasserwaage aus.
+3. Markiere die Löcher. **Zwei diagonale Löcher pro Arm** reichen.
 
----
+> 💡 Hauptarm auf der anderen Seite? Dreh die Schablone um und richte sie an der Unterkante aus.
 
-### 6.1 Montageanleitung: Direkte Wandmontage (Option A)
-Es gibt zwei Möglichkeiten, um sicherzustellen, dass dein System bei der Direktmontage an der Wand perfekt ausgerichtet ist:
+<a href="images/01_overview/drill_template.png"><img src="images/01_overview/drill_template.png" width="600" alt="Bohrschablone"></a>
 
-#### Methode 1: Verwendung der IT2-Bohrschablone (Empfohlen)
-Dies ist der einfachste und präziseste Weg, um deine Bohrlöcher zu positionieren.
-1. Richte die Mitte der Schablone an deiner markierten Bullseye-Höhe (1.73m) aus.
-2. Nivelliere die Schablone (Wasserwaage).
-3. Markiere die Bohrpositionen durch die dafür vorgesehenen Punkte auf der Schablone.
-    > 💡 **Tipp:** Um das Bohren zu minimieren und gleichzeitig perfekte Stabilität zu gewährleisten, empfehle ich, pro Arm nur **zwei diagonale Löcher** (z. B. oben-links und unten-rechts) anstatt aller vier zu verwenden.
+### Option 2: Messen und anzeichnen
 
-> 💡 **Tipp:** Wenn du die Ausrichtung der Kamera-Arme ändern möchtest (z. B. den Hauptarm links statt rechts positionieren), drehe die Schablone einfach um. Du kannst dann eine Wasserwaage an der Unterkante verwenden, um sie perfekt auszurichten.
-
-![drill_template](images/01_overview/drill_template.png)
-
-#### Methode 2: Manuelles Anzeichnen & Zeichnen
-Wenn du die Positionen lieber selbst ohne die 3D-gedruckte Schablone markieren möchtest, folge den Maßen in der untenstehenden technischen Zeichnung. Dies stellt den korrekten 120-Grad-Versatz und den Abstand zum Bullseye sicher.
-
-![manual_marking](images/01_overview/manual_marking.png)
+<a href="images/01_overview/manual_marking.png"><img src="images/01_overview/manual_marking.png" width="600" alt="Manuelles Anzeichnen"></a>
 
 ---
 
-### 6.2 Montageanleitung: Baseplate-Montage (Option B)
-Bitte folge den detaillierten Anweisungen zur Wandmontage und Ausrichtung im **[IT2 Baseplate Handbuch](BASEPLATE.de.md)**.
+## 6. Tipps
 
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
-
----
-
-## 7. Profi-Tipps & Fehlerbehebung
-
-Um das bestmögliche Erlebnis mit deinem IT2-System zu gewährleisten, befolge diese Profi-Tipps.
-
-### 7.1 Best Practices für die Montage
-Achte beim Festziehen der Schrauben darauf, diese nur **"handfest"** anzuziehen.
-*   Vermeide übermäßiges Festziehen, da dies die Schmelzeinsätze belasten kann.
-*   **Selbstschneidende Version:** Sei besonders vorsichtig bei der selbstschneidenden Version. Die Kunststoffgewinde können leicht überdrehen, was **irreversibel** ist, wenn zu viel Kraft angewendet wird.
-
-### 7.2 Verstecken des Winmau Plasma Stromkabels
-**Schritt 1:** ...
-**Schritt 2:** ...
-*(Anleitung folgt in Kürze)*
-
-### 7.3 Verstecken des Target Corona Stromkabels
-**Schritt 1:** ...
-**Schritt 2:** ...
-*(Anleitung folgt in Kürze)*
-
-[Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+- Schrauben nur **handfest** anziehen - zu festes Anziehen belastet die Schmelzeinsätze.
+- **Selbstschneidende Version:** Kunststoffgewinde überdrehen leicht, und das ist **nicht rückgängig zu machen**.
 
 ---
 
-## 8. Empfohlene Elektronik
+## 7. Elektronik & FAQ
 
-| Teil-Name    | Typ                                    | Link | Kommentar                                      |
-| ------------ | -------------------------------------- | ---- | ---------------------------------------------- |
-| Kameras      | HBV OV2710                             | [Aliexpress](https://s.click.aliexpress.com/e/_c4bziy33) | Beste Preis-Leistungs-Kameras.                 |
-| LED-Streifen | Auxmer 12V 9.6W LED-Streifen           | [Aliexpress](https://s.click.aliexpress.com/e/_c3z7FC4l) | Mein Favorit. Beste Farbwiedergabe.            |
-| Netzteil     | 12V 3A Netzadapter                     | [Aliexpress](https://s.click.aliexpress.com/e/_c2IYxq1R) | Erforderlich für den DIY LED-Streifen.         |
-| DC-Anschluss | 2.1mm DC-Hohlbuchse                    | [Aliexpress](https://s.click.aliexpress.com/e/_c3L2uy4H) | Zum Anschluss der Stromversorgung an die LEDs. |
-| PC           | Dell Wyse 5070 ≥4GB RAM ≥ 16GB Storage   |      | Mein Favorit. Gutes Preis-Leistungs-Verhältnis. |
-| Touchscreen  | Anmite 16" Touchscreen                 | [Aliexpress](https://s.click.aliexpress.com/e/_c34qKHYZ) | Mein Favorit. Gutes Preis-Leistungs-Verhältnis. |
+<details>
+<summary><b>Empfohlene Elektronik</b></summary>
+
+| Teil | Typ | Link | Hinweis |
+| ---- | --- | ---- | ------- |
+| Kameras | HBV OV2710 | [Aliexpress](https://s.click.aliexpress.com/e/_c4bziy33) | Bestes Preis-Leistungs-Verhältnis |
+| LED-Streifen | Auxmer 5000K 12V 9.6W | [Aliexpress](https://s.click.aliexpress.com/e/_c3z7FC4l) | Beste Farbwiedergabe |
+| Netzteil | 12V 3A | [Aliexpress](https://s.click.aliexpress.com/e/_c2IYxq1R) | Für den DIY-LED-Streifen |
+| DC-Anschluss | 2,1mm DC-Hohlbuchse | [Aliexpress](https://s.click.aliexpress.com/e/_c3L2uy4H) | Netzteil → LEDs |
+| PC | Dell Wyse 5070 (≥4GB RAM, ≥16GB Speicher) | | Gutes Preis-Leistungs-Verhältnis |
+| Touchscreen | Anmite 16" | [Aliexpress](https://s.click.aliexpress.com/e/_c34qKHYZ) | Gutes Preis-Leistungs-Verhältnis |
+
+</details>
+
+<details>
+<summary><b>Welche Kameras?</b></summary>
+
+Die **HBV OV2710**. Autodarts ist in der Auflösung begrenzt, teurere Kameras bringen also nichts. Die günstigere OV9732 braucht deutlich bessere Beleuchtung.
+
+</details>
+
+<details>
+<summary><b>Welcher LED-Streifen?</b></summary>
+
+Keine USB-Streifen. Budget: ein 6000K COB-Streifen (12V oder 24V). Am besten: **Auxmer 5000K, 120 LEDs/m (9.6W, CRI90)** - in meinen Tests sogar besser als der Winmau Plasma.
+
+</details>
+
+<details>
+<summary><b>Raspberry Pi oder Mini-PC?</b></summary>
+
+Wenn du nicht schon einen Pi hast, nimm einen generalüberholten Mini-PC - oft günstiger (ab 50 €), schneller und besser mit Touchscreens. Mein Favorit: **Dell Wyse 5070** (4GB RAM, 16GB Speicher).
+
+</details>
 
 ---
 
-## 9. FAQ
+## 8. Lizenz
 
-### F: Welche Kameras sollte ich wählen?
-**A:** Der klare Preis-Leistungs-Sieger ist die **HBV OV2710**. Investitionen in teurere Kameras mit höherer Auflösung sind unnötig, da Autodarts in der Auflösung begrenzt ist. Während die **OV9732** eine günstigere Alternative ist, erfordert sie eine deutlich bessere Beleuchtung; daher empfehle ich ausschließlich die OV2710 wegen ihrer überlegenen Handhabung verschiedener Lichtverhältnisse.
-
-### F: Welchen LED-Streifen sollte ich nehmen?
-**A:** Vermeide USB-Lichtstreifen. Der Community-Standard sind **6000K COB-LEDs** (12V oder 24V). Meine persönliche Empfehlung ist der **Auxmer 120 LEDs/m (9.6W, CRI90)**; in meinen Tests hat er sogar den Winmau Plasma übertroffen. Wenn du ein begrenztes Budget hast, funktioniert jeder 6000K-Streifen mit etwa 10W pro meter, vorausgesetzt, er ist hell genug.
-
-### F: Sollte ich einen Raspberry Pi oder einen Mini-PC verwenden?
-**A:** Sofern du nicht bereits einen Raspberry Pi besitzt, empfehle ich den Kauf eines generalüberholten Mini-PCs. Diese sind oft günstiger (ab 50 €) und bieten eine bessere Leistung sowie Touchscreen-Unterstützung. Mein persönlicher Favorit ist der **Dell Wyse 5070** (4 GB RAM, 16 GB Speicher), der weit verbreitet generalüberholt erhältlich ist und die Autodarts-Software perfekt bewältigt.
-
----
-
-## 10. Lizenzierung & Community-Support
-IT2 wird unter einer benutzerdefinierten Lizenz bereitgestellt. Informationen zur kommerziellen Nutzung, zum privaten Teilen und zum Community-Support findest du in der Datei **[LICENSE.md](LICENSE.md)**.
+IT2 steht unter einer eigenen Lizenz zu kommerzieller Nutzung, privatem Teilen und Community-Support - siehe **[LICENSE.md](LICENSE.md)**.
